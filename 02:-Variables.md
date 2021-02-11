@@ -37,4 +37,7 @@ All of the included data types support being printed stringified with the `str` 
 ```
 ▷ str(x) + " " + str(b) + " " + s + " " + str(a)
 10 true string [1, 2, 3, 4]
+
+▷ print(x, b, s, a)
+10 true string [1, 2, 3, 4]
 ```
