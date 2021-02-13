@@ -4,7 +4,7 @@ There are two methods you can use to get z up and running. The first is to downl
 
 To get a binary head over to the [releases](https://github.com/zhooda/zlang-interpreter/releases) and download the latest release! A mild disclaimer, things in the language will change. It is still very much alpha software and there will be plenty of breaking changes before a v1.0.0 or even a v0.2.0.
 
-If you have a Mac with Apple Silicon, just download the `darwin/amd64` version which will run under Rosetta, as go currently doesn't let me compile for `darwin/arm64`. Once go 1.16.0 is released I will add `darwin/arm64` binaries along with the rest of them.
+If you have a Mac with Apple Silicon, download the `darwin/arm64` version. It may be a bit buggy but it is built for native ARM with go1.16rc1.
 
 Once you've downloaded the archive, you can extract it. Once extracted you should have a file structure that looks like this:
 
