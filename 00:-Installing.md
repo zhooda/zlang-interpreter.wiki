@@ -4,7 +4,7 @@ There are two methods you can use to get z up and running. The first is to downl
 
 To get a binary head over to the [releases](https://github.com/zhooda/zlang-interpreter/releases) and download the latest release! A mild disclaimer, things in the language will change. It is still very much alpha software and there will be plenty of breaking changes before a v1.0.0 or even a v0.2.0.
 
-You can also get the VSCode syntax highlighting extension [here](https://github.com/zhooda/zlang-vscode/releases)!
+You can also get the VSCode syntax highlighting extension [here](https://github.com/zhooda/zlang-vscode/releases)! Download the .vsix file and open the command palette in VSCode `ctrl + shift + p` (`cmd + shift + p` on mac), type `vsix` and choose the `install from vsix` option and select the downloaded extension file!
 
 If you have a Mac with Apple Silicon, download the `darwin/arm64` version. It may be a bit buggy but it is built for native ARM with go1.16rc1.
 
